@@ -5,7 +5,7 @@ go 1.24.0
 require (
 	github.com/compose-spec/compose-go/v2 v2.10.1
 	github.com/docker/docker v28.5.2+incompatible
-	github.com/docker/go-connections v0.6.0
+	github.com/docker/go-connections v0.7.0
 	github.com/hashicorp/terraform-plugin-framework v1.17.0
 	github.com/hashicorp/terraform-plugin-log v0.10.0
 	gopkg.in/yaml.v3 v3.0.1
